@@ -30,4 +30,4 @@ My background is ICT and Business Intelligence, and I use AI tools to build fast
 
 ### My last 12 weeks
 
-<img src="assets/city.svg?v=2" width="100%" alt="My contributions of the last 12 weeks, drawn as a city: every tower is one day" />
+<img src="assets/city-v2.svg" width="100%" alt="My contributions of the last 12 weeks, drawn as a city: every tower is one day" />
